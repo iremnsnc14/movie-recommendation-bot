@@ -1,0 +1,4 @@
+genai-env/
+__pycache__/
+.env
+
